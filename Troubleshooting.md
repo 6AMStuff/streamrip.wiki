@@ -2,7 +2,7 @@ If you're getting an error that looks something like `command not found: rip`, m
 
 If you're having other issues with the tool, try the following:
 
-- Consult the [help pages](https://github.com/nathom/streamrip/wiki/Troubleshooting) and their example commands.
+- Consult the [help pages](https://github.com/nathom/streamrip/wiki/Help-Pages) and their example commands.
 
   ```bash
   rip --help
