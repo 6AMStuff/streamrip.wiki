@@ -43,10 +43,14 @@ youtube:
 database:
   enabled: true
   path:
+# Convert tracks to a codec after downloading them.
 conversion:
   enabled: false
+  # FLAC, ALAC, OPUS, MP3, VORBIS, or AAC
   codec:
+  # In Hz. Tracks are downsampled if their sampling rate is greater than this. Values greater than 48000 are only recommended if the audio will be processed. It is otherwise a waste of space as the human ear cannot discern higher frequencies.
   sampling_rate:
+  # Only 16 and 24 are available. It is only applied when the bit depth is higher than this value.
   bit_depth:
 # Filter a Qobuz artist's discography. Set to 'true' to turn on a filter.
 filters:
@@ -90,6 +94,8 @@ check_for_updates: true
 lastfm:
   # The source on which to search for the tracks.
   source: qobuz
+  # If no results were found with the primary source, the item is searched for on this one.
+  fallback_source: deezer
 # Download (and convert) tracks all at once, instead of sequentially. If you are converting the tracks, and/or have fast internet, this will substantially improve processing speed.
 concurrent_downloads: false
 ```
