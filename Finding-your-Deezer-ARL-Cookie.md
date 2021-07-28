@@ -1,4 +1,4 @@
-Log into [deezer.com](https://www.deezer.com/) using your favorite browser. Then, follow the instructions for your browser below.
+Log into [deezer.com](https://www.deezer.com/) using your favorite browser. Then, follow the instructions for your browser below **within the same tab**.
 
 # Safari
 
