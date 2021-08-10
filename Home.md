@@ -14,10 +14,62 @@ You should see an application that only contains text pop up. It may look intimi
 
 ## Installing Python and adding it to your `PATH`
 
-To start using streamrip, you need to install `Python` which is an *interpreter*. This essentially takes the source code of streamrip and translates it into instructions that your computer can process. It is necessary to run the `rip` program. You can find copies copies of Python [here](https://www.python.org/downloads/) that you can download. **You must download a version greater than or equal to `3.8`.**
+**For this step, you will need administrator access.**
 
-After you have downloaded the file, opened it, and followed the on-screen instructions, verify that Python has been properly installed by typing the following in your Command Line, and pressing enter:
+### macOS
+
+The easiest way to do this is through [homebrew](https://brew.sh), which is a nifty package manager for macOS. To install homebrew, copy and paste the following into the command line
 
 ```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+At some point during the installation, the administrator password will be requested. When you type it in, characters don't show up on the screen for security reasons.
+
+After the process has been completed, check that `brew` is installed by running `brew --version`, which should display something like 
+
+```
+Homebrew 3.2.6
+Homebrew/homebrew-core (git revision c39f595a00; last commit 2021-08-09)
+Homebrew/homebrew-cask (git revision f5c10cb908; last commit 2021-08-09)
+```
+
+Next, type
+
+```
+brew install python3
+```
+
+and it should be installed momentarily.
+
+Verify that you have `python3` installed by typing `python3 --version`, which should output something like `Python 3.9.6`. If all of this is working, continue to the next step.
+
+For **Windows**, go to [this page](https://www.python.org/downloads/windows/) to find versions of python that you can download. Pick anything greater than or equal to version `3.8`. Download the file, follow the prompts on the installer, and verify that you have `python3` installed by typing
+
+```
+python --version
+```
+
+or
+
+```
 python3 --version
 ```
+
+If you're getting an error message along the line of `command not found`, follow the instructions [here](https://www.howtogeek.com/197947/how-to-install-python-on-windows/) to add the python executable to your `Path` variable.
+
+### Installing streamrip
+
+The copy of `python3` you have just installed should come packaged with `pip3` (may be called `pip`), which is the Python package manager. This is what you will use to install streamrip, and other python programs. Run
+
+```bash
+pip3 install streamrip
+```
+
+At this point, you should be done. Verify the installation by typing
+
+```bash
+rip --version
+```
+
+This should output something like `Rip (version 1.2)`. If you get a `command not found` message, you need to add the `rip` program to your `PATH` (`Path` for Windows).
