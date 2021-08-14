@@ -1,8 +1,9 @@
 # Detailed installation instructions
 
+**This page is for those having trouble installing `streamrip` using the instructions on the main page**
+
 ## Finding your Command Line application
 
-**This page is for those having trouble installing `streamrip` using the instructions on the main page**
 
 To begin, you'll need to get familiar with the command line. The command line is an application that allows you to send commands directly to the operating system without a Graphical User Interface, that is, any application that has elements beside text. To begin, find the Command Line application for your Operating System.
 
