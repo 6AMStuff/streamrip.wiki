@@ -1,6 +1,7 @@
 This is a list of tag names that you can exclude using the `metadata.exclude` key in the config file
 
 ```toml
+# config.toml, v1.4 or greater
 [metadata]
 # The following metadata tags won't be applied
 exclude = []
