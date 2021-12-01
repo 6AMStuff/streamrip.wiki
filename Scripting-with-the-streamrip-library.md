@@ -96,4 +96,4 @@ These are all fetched by the client, but can be passed in to save time.
 
 ### Deezer
 
-- `arl`: See []()
+- `arl`: See [Finding your ARL](https://github.com/nathom/streamrip/wiki/Finding-Your-Deezer-ARL-Cookie)
