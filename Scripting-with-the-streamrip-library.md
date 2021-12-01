@@ -73,3 +73,27 @@ my_album = streamrip.media.Album(client=my_deezer_client, id=album_id)
 my_album.load_meta()
 my_album.download()
 ```
+
+## Authentication
+
+To authenticate a client, the `login` method of the `Client` must be used. This documents the parameters you need to pass for each source.
+
+### Qobuz
+
+- `email`: The email used for the account
+- `pwd`: The md5 hash of the account password.
+- (optional) `app_id`: If this is passed in, `QobuzClient` won't scrape it again.
+- (optional) `secrets`: If this is passed in, `QobuzClient` won't scrape it again.
+
+### TIDAL
+
+These are all fetched by the client, but can be passed in to save time.
+
+- `user_id`
+- `country_code`
+- `access_token`
+- `refresh_token`
+
+### Deezer
+
+- `arl`: See []()
