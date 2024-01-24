@@ -73,4 +73,4 @@ At this point, you should be done. Verify the installation by typing
 rip --version
 ```
 
-This should output something like `Rip (version 1.2)`. If you get a `command not found` message, you need to add the `bin` directory of your python installation to your `PATH` (`Path` for Windows).
+This should output something like `Rip (version 1.2)`. If you get a `command not found` message, you need to add the `bin` directory of your python installation to your `PATH` (`Path` for Windows). #578
