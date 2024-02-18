@@ -9,7 +9,7 @@ To begin, you'll need to get familiar with the command line. The command line is
 
 On **macOS** press ⌘-space to activate spotlight, and type in `Terminal`. Select the app with a black icon containing `>_`.
 
-On **Windows**, use the type `cmd` into the Start Menu and open the Command Prompt.
+On **Windows**, click the windows key on your keyboard or taskbar, type "cmd" and open Command Prompt.
 
 You should see an application that only contains text pop up. It may look intimidating at first, but it will get much easier as you get more familiar with it. 
 
