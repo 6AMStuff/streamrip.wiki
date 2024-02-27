@@ -5,7 +5,7 @@ All downloads in streamrip go through the same pipeline. Items start with some b
 We can get started with the `client` submodule, which handles API calls to each of the services. This tutorial will use Qobuz, but the code can be swapped out for any of the sources.
 
 ```py
-from streamrip.clients import QobuzClient
+from streamrip.client import QobuzClient
 from streamrip.config import Config
 
 config = Config.defaults()
