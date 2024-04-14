@@ -73,4 +73,6 @@ At this point, you should be done. Verify the installation by typing
 rip --version
 ```
 
-This should output something like `Rip (version 1.2)`. If you get a `command not found` message, you need to add the `bin` directory of your python installation to your `PATH` (`Path` for Windows).
+This should output something like `Rip (version 1.2)`. If you get a `command not found` message, you need to add the `bin` directory of your python installation to your `PATH` (`Path` for Windows). If you don't know which shell you are using, you can type in your terminal `echo $SHELL`, and then search from there how to easiest add to your PATH. 
+
+Hint: When you install streamrip, you should get a warning in your terminal that Python is not your PATH, along with the file location of the Python bin directory. It may be located in `/Users/[your name]/Library/Python/3.9/bin` for Mac users, for example.
