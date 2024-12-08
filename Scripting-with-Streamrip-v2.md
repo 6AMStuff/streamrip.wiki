@@ -35,8 +35,9 @@ Instead, we use the `Pending` and `Media` types to handle all the requests and d
 ```py
 # same thing as before
 from streamrip.media import Album, PendingAlbum
-from streamrip.db import Dummy
-p = PendingAlbum("123456", c, config, Dummy())
+from streamrip.db import Dummy, Database
+db = Database(downloads=Dummy(), failed=Dummy())
+p = PendingAlbum("123456", c, config, db)
 ```
 
 This doesn't send any requests yet. To get the metadata, we "resolve" the `Pending` item into a `Media`, in this case `Album`.
